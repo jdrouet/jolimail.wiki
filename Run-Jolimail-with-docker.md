@@ -46,4 +46,4 @@ networks:
 
 Then, by doing `docker-compose up` you should be able to [open your browser](http://localhost:3000) and see the main page.
 
-Now, to have an instance of [Catapulte](https://github.com/jdrouet/catapulte) started to be able to start the whole pipeline, it will be described in another wiki page.
+Now, to have an instance of [Catapulte](https://github.com/jdrouet/catapulte) started to be able to start the whole pipeline, it is described [[here|Run Jolimail and Catapulte with docker]]
