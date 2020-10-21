@@ -1,5 +1,3 @@
-# Run Jolimail with Docker
-
 💌 Jolimail is a quite simple web application built with 🦀 Rust and React and is made to run in a 🐳 [Docker environment](https://docs.docker.com/get-docker/).
 
 It has, as a single dependency, 🐘 [Postgres](https://hub.docker.com/_/postgres) as a database.
